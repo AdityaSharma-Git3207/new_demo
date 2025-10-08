@@ -1,3 +1,4 @@
 a = 1 + 5
-print("value of a = ", a)
+b = 1
+print("value of b = ", b)
 print("value of a = ", a)
